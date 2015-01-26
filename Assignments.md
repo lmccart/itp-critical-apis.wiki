@@ -2,4 +2,4 @@
 
 ## Project 2 (DUE 2/25)
 
-## Project 3 (DUE 3/11)
+## Final Project (DUE 3/11)
