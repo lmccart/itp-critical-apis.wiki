@@ -18,6 +18,7 @@ Some possibilities include:
 On 2/25 there will be final project proposals. Each person will have ~5 minutes for presentation and feedback. You should present (1) your idea, with accompanying sketches and (2) a small experiment creating some piece of your project, or a mockup of the idea. This could take the form of a video, a performative experiment, some design mockups, etc. **Give us something to react to as a piece, not just an idea.**
 
 * Name - [link name](http://)
+* Renata Kuba - [Mirror Yourself] (http://www.renatakuba.com/?p=268)
 
 
 ## Final Project (Due 3/11)
