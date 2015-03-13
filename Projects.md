@@ -19,9 +19,11 @@ On 2/25 there will be final project proposals. Each person will have ~5 minutes 
 
 * Name - [link name](http://)
 * Renata Kuba - [Mirror Yourself] (http://www.renatakuba.com/?p=268)
-* Yurika Mulase - [Wikipedia API] (http://www.yurikamulase.com/critical-apis-final-wikipedia-revisions/)
+
 
 
 ## Final Project (Due 3/11)
 
-The final project will be due on 3/11. We will have ~10 minutes per person for presentation and feedback. 
+The final project will be due on 3/11. We will have ~10 minutes per person for presentation and feedback.
+
+* Yurika Mulase - [Wikipedia API] (http://www.yurikamulase.com/critical-apis-final-wikipedia-revisions/)
