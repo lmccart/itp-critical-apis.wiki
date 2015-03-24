@@ -7,3 +7,25 @@
 * [Yahoo pipes](https://pipes.yahoo.com/pipes/)
 * [Temboo](https://www.temboo.com/)
 * [Kimono](https://www.kimonolabs.com/) - turn websites into structured APIs
+
+
+## Accessing APIs
+
+* Tools
+  * [Basic unix commands](http://www.webmonkey.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands)
+  * [Chrome extension for viewing JSON](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en)
+  * [p5.js](http://p5js.org)
+  * [jQuery](http://jquery.com/download/)
+  * [node](http://nodejs.org)
+  * [servi](https://github.com/antiboredom/servi.js) - [documentation](https://github.com/antiboredom/servi.js/wiki) 
+* Tutorials
+  * [Running a local http server](https://github.com/shiffman/The-Nature-of-Code-JTerm-2015/wiki/Local-Server-Tutorial)
+  * [Loading data client-side with AJAX](https://github.com/lmccart/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
+  * [Instagram API how-to](https://github.com/robynitp/networkedmedia/wiki/Instagram-API-How-to)
+* Examples
+  * [p5.js AJAX examples](https://github.com/lmccart/itp-critical-apis/tree/master/Using_APIs/01_ajax_p5_examples)
+  * [jQuery AJAX examples](https://github.com/lmccart/itp-critical-apis/tree/master/Using_APIs/02_ajax_jquery_examples)
+  * [Instagram API example](https://github.com/lmccart/itp-critical-apis/tree/master/Using_APIs/03_ajax_instagram_example)
+  * [servi API examples](https://github.com/lmccart/itp-critical-apis/tree/master/Using_APIs/04_servi_api_examples)
+  * [servi general examples](https://github.com/lmccart/itp-critical-apis/tree/master/Using_APIs/05_servi_general_examples)
+
