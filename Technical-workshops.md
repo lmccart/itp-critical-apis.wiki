@@ -1,4 +1,4 @@
-## API shortcuts and alternatives
+## Workshop 0: API shortcuts and alternatives
 
 * [IFTTT](https://ifttt.com/)
 * [Zapier](https://zapier.com)
@@ -9,7 +9,7 @@
 * [Kimono](https://www.kimonolabs.com/) - turn websites into structured APIs
 
 
-## Accessing APIs
+## Workshop 1: accessing APIs
 
 * Tools
   * [Basic unix commands](http://www.webmonkey.com/2010/02/learn_enough_unix_for_your_resume/#Basic_Commands)
@@ -30,6 +30,11 @@
   * [servi general examples](https://github.com/lmccart/itp-critical-apis/tree/master/Using_APIs/05_servi_general_examples)
 
 
-## Web scraping
+## Workshop 2: web scraping
 
-## 
+## Workshop 3: create your own API
+* Guest lecturer [Sam Slover](http://samslover.com/)
+* Create your own API with node.js.
+* Model and collect data.
+* Create and serve-up API endpoints in a RESTful style (responding with JSON).
+* [demo code and notes](https://github.com/sslover/restful-api-node-express-mongodb-heroku-boilerplate)
