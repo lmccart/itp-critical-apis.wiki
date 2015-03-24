@@ -2,7 +2,7 @@
 
 Creatively visualize or display some data you obtain from an API in order to express a point of view. Some starting points for ideas:
 * What is the intended or expected use of the API or the data you're obtaining, and how might you use it differently?
-* What doesn't the API allow you to do, and how could you work around this?
+* What doesn't the API allow you to do, and how could you work around this? How could you "break" an API?
 * How might you present data to influence the perspectives, actions and decisions of others?
 * What are some unexpected or uncomfortable datasets we don't often think about?
 * What is the most interesting data you can find? What is an unexpected way to experience it?
@@ -12,12 +12,18 @@ Check out [this section](https://github.com/lmccart/itp-critical-apis/blob/maste
 This project can be broken into two parts: (1) getting the data from the API, and (2) displaying it somehow. Either part can be done programmatically or by hand.
 
 
-
 ## Project 2: DUE 4/22
+
+Use a web scraping technique to obtain some data not easily obtained from an API. Present this data in some interesting way. Some starting points for ideas:
+* What data are we not able to normally access? Why not?
+* How could you recontextualize some information you find online to present a different point of view?
+* How could you make the data available to others? Think low-tech as well as high-tech.
 
 ## Project 3: DUE 5/6
 
-The class will be based around a semester long final project, with a final project proposal in week 5. The final project should be a creative project that is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, final projects can take any form. Think about how your work may be best communicated and most affecting? Possibilities include video, website, intervention, physical object, performance, essay, or anything else. You may work together. You are welcome to use any language or tool for your work.
+The final project is open-ended. You can further develop one of your previous projects, or you can create something new. In any case, it should be a creative project that is inspired by the concepts we've covered this semester and expresses a point of view.
+
+You should feel free to think non-traditionally, final projects can take any form. Think about how your work may be best communicated and most affecting. Possibilities include video, website, intervention, physical object, performance, essay, or anything else. You may work together. You are welcome to use any language or tool for your work.
 
 Some possibilities include:
 * Create a visualization that reveals something unexpected.
