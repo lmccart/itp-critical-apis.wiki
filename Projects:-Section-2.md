@@ -5,6 +5,7 @@ Creatively visualize or display some data you obtain from an API in order to exp
 * What doesn't the API allow you to do, and how could you work around this?
 * How might you present data to influence the perspectives, actions and decisions of others?
 * What are some unexpected or uncomfortable datasets we don't often think about?
+* What is the most interesting data you can find? What is an unexpected way to experience it?
 
 Check out [this section](https://github.com/lmccart/itp-critical-apis/blob/master/README.md#apis) for links to many APIs you might use. Feel free to search for others that aren't on this list.
 
