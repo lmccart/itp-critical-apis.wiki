@@ -1,1 +1,32 @@
-hi
+## Project 1: DUE 4/8
+
+Creatively visualize or display some data you obtain from an API in order to express a point of view. Some starting points for ideas:
+* What is the intended or expected use of the API or the data you're obtaining, and how might you use it differently?
+* What doesn't the API allow you to do, and how could you work around this?
+* How might you present data to influence the perspectives, actions and decisions of others?
+* What are some unexpected or uncomfortable datasets we don't often think about?
+
+Check out [this section](https://github.com/lmccart/itp-critical-apis/blob/master/README.md#apis) for links to many APIs you might use. Feel free to search for others that aren't on this list.
+
+This project can be broken into two parts: (1) getting the data from the API, and (2) displaying it somehow. Either part can be done programmatically or by hand.
+
+
+
+## Project 2: DUE 4/22
+
+## Project 3: DUE 5/6
+
+The class will be based around a semester long final project, with a final project proposal in week 5. The final project should be a creative project that is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, final projects can take any form. Think about how your work may be best communicated and most affecting? Possibilities include video, website, intervention, physical object, performance, essay, or anything else. You may work together. You are welcome to use any language or tool for your work.
+
+Some possibilities include:
+* Create a visualization that reveals something unexpected.
+* Use data obtained via an API to create a false or misleading portrait of someone or something.
+* Subvert, misuse, or break an API in an interesting way.
+* Dive deep into quantified self and use the data to modify or influence yours or someone else's life.
+* Create a performance or intervention that makes us aware of some system or data you feel strongly about.
+* Visualize data using unexpected materials or medium.
+* Scrape or somehow obtain access to data you wouldn't normally be able to, and make it available to others via an API you create.
+* Design a custom API that allows others to control something else in the world, and invite others to use it.
+* Create a physical device or object that is controlled by data you obtain via an API.
+* Create a physical interface that lets people experience data obtained via an API.
+* Anything else of your choosing!
