@@ -22,7 +22,7 @@ Sign up for the reading(s) you'd like to present on by putting your name next to
 
 ## Part 2: Response and freedom
 * [Critical Art Engineering](http://www.critical-art.net/books/ecd/ecd2.pdf), Electronic Civil Disobedience
-* Manifestos
+* Manifestos (Nicholas Hagans)
   * [UBERMORGEN.COM](http://www.ubermorgen.com/manifesto/)
   * [Critical Engineering](http://criticalengineering.org/), Julian Oliver, Gordan Savičić, Danja Vasiliev
   * [A Hacker Manifesto](http://subsol.c3.hu/subsol_2/contributors0/warktext.html), McKenzie Wark
