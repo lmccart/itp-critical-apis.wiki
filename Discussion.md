@@ -15,7 +15,7 @@ Sign up for the reading(s) you'd like to present on by putting your name next to
 
 ## Part 1: Protocol and control
 
-* Tania Bucher, [Objects of Intense Feeling: The Case of the Twitter API](http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api)
+* Tania Bucher, [Objects of Intense Feeling: The Case of the Twitter API] (http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api) (Jaclyn Wickham)
 * Alexander Galloway, [Protocol](http://thecomposingrooms.com/research/reading/GALLOWAY-Alexander.-Protocol.pdf) - Introduction pg3-27 (Xiaolong Mou)
 * [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
