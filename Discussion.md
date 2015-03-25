@@ -32,6 +32,6 @@ Sign up for the reading(s) you'd like to present on by putting your name next to
 
 ## Part 3: Networks
 
-* [Impersonating the Machine](http://booktwo.org/notebook/impersonating-the-machine/), James Bridle (Ava)
+* [Impersonating the Machine](http://booktwo.org/notebook/impersonating-the-machine/), James Bridle (Ava, AV)
 * [The Cult of Sharing](http://www.mrteacup.org/post/the-cult-of-sharing.html), Mike Bulajewski - also check out ["below the API"](http://www.forbes.com/sites/anthonykosner/2015/02/04/google-cabs-and-uber-bots-will-challenge-jobs-below-the-api/) (Kaz Sakamoto)
 * [The Epic Struggle for the Internet of Things](http://www.strelka.com/en/press/books/the-epic-struggle-for-the-internet-of-things), Bruce Sterling  (Jingwen Zhu)
