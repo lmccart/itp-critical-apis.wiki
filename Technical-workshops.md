@@ -8,6 +8,7 @@
 * [Temboo](https://www.temboo.com/)
 * [Kimono](https://www.kimonolabs.com/) - turn websites into structured APIs
 
+Use one of the above tools to obtain some data or create a system that somehow changes your perspective on something in your life / the world.
 
 ## Workshop 1: accessing APIs
 
