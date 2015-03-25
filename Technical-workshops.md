@@ -1,12 +1,12 @@
 ## Workshop 0: API shortcuts and alternatives
 
 * [IFTTT](https://ifttt.com/)
-* [Zapier](https://zapier.com)
 * [import.io](https://import.io/)
+* [Kimono](https://www.kimonolabs.com/) - turn websites into structured APIs
+* [Temboo](https://www.temboo.com/)
+* [Zapier](https://zapier.com)
 * [itDuzzit](http://cloud.itduzzit.com/)
 * [Yahoo pipes](https://pipes.yahoo.com/pipes/)
-* [Temboo](https://www.temboo.com/)
-* [Kimono](https://www.kimonolabs.com/) - turn websites into structured APIs
 
 Use one of the above tools to obtain some data or create a system that somehow changes your perspective on something in your life / the world.
 
