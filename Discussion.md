@@ -24,7 +24,7 @@ Sign up for the reading(s) you'd like to present on by putting your name next to
 * [Critical Art Ensemble](http://www.critical-art.net/books/ecd/ecd2.pdf), Electronic Civil Disobedience (Nicholas Hagans)
 * Manifestos (Pat Shiu, Jeremy White) 
   * [UBERMORGEN.COM](http://www.ubermorgen.com/manifesto/)
-  * [Critical Engineering](http://criticalengineering.org/), Julian Oliver, Gordan Savičić, Danja Vasiliev(Rubin Huang) 
+  * [Critical Engineering](http://criticalengineering.org/), Julian Oliver, Gordan Savičić, Danja Vasiliev 
   * [A Hacker Manifesto](http://subsol.c3.hu/subsol_2/contributors0/warktext.html), McKenzie Wark
 * [The ABC of Tactical Media](http://subsol.c3.hu/subsol_2/contributors2/garcia-lovinktext.html), David Garcia, Geert Lovink and [The Exploit: A Theory of Networks](http://lab404.com/379/galloway_thacker_exploit.pdf), Alexander Galloway(Amelia Winger-Bearskin)
 
@@ -34,4 +34,4 @@ Sign up for the reading(s) you'd like to present on by putting your name next to
 
 * [Impersonating the Machine](http://booktwo.org/notebook/impersonating-the-machine/), James Bridle (AV, Crystal Brusch)
 * [The Cult of Sharing](http://www.mrteacup.org/post/the-cult-of-sharing.html), Mike Bulajewski - also check out ["below the API"](http://www.forbes.com/sites/anthonykosner/2015/02/04/google-cabs-and-uber-bots-will-challenge-jobs-below-the-api/) (Kaz Sakamoto, Caroline Chiu)
-* [The Epic Struggle for the Internet of Things](http://www.strelka.com/en/press/books/the-epic-struggle-for-the-internet-of-things), Bruce Sterling  (Jingwen Zhu)
+* [The Epic Struggle for the Internet of Things](http://www.strelka.com/en/press/books/the-epic-struggle-for-the-internet-of-things), Bruce Sterling  (Jingwen Zhu,Rubin Huang)
