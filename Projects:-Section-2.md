@@ -20,6 +20,7 @@ This project can be broken into two parts: (1) getting the data from the API, an
 * Nicholas Hagans: [Instagram Visibility](https://github.com/hagansna/ITP-Class/tree/master/project1) (Need instagram.html, instagram1.js, and jquery to view) 
 * AV(Sehyun Kim): [Google Map] (http://104.131.12.68:3005/)
 * Brigitte Jellinek: [Hip vs Clean](http://pure-refuge-8886.herokuapp.com/) comparing foursquare rankings and restaurant inspection scores for NYC restaurants
+* Ainsley O'Connell: [#gunporn] (http://www.ainsleyoc.com/critical-apis/project-1-instagrams-gunporn/)
 
 
 ## Project 2: DUE 4/22
