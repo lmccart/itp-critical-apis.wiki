@@ -11,7 +11,7 @@ Check out [this section](https://github.com/lmccart/itp-critical-apis/blob/maste
 
 This project can be broken into two parts: (1) getting the data from the API, and (2) displaying it somehow. Either part can be done programmatically or by hand.
 
-* Amelia Winger-Bearskin's [Project Native American Search Term NYT API using p5]: (https://github.com/Ameliawb/CriticalAPIS_Project1_p5)
+* Amelia Winger-Bearskin's [Project Native American Search Term NYT API using p5](https://github.com/Ameliawb/CriticalAPIS_Project1_p5)
 * Jingwen Zhu: [Pinstagram](http://104.131.178.150:3004/)
 * Kaz Sakamoto: [Foursquare Checkins](https://dl.dropboxusercontent.com/u/60299613/CriticalAPI_Project1/Checkins.html)
 [Foursquare Art in Chelsea](https://dl.dropboxusercontent.com/u/60299613/CriticalAPI_Project1/Art.html)
