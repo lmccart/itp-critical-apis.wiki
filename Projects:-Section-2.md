@@ -16,7 +16,7 @@ This project can be broken into two parts: (1) getting the data from the API, an
 * Kaz Sakamoto: [Foursquare Checkins](https://dl.dropboxusercontent.com/u/60299613/CriticalAPI_Project1/Checkins.html)
 [Foursquare Art in Chelsea](https://dl.dropboxusercontent.com/u/60299613/CriticalAPI_Project1/Art.html)
 * Rubin Huang: [DNA Data](http://rubinhuang.com/critical_api/week1/)
-* Pat Shiu: [Citi Bikes Available](https://github.com/patshiu/CriticalAPIsAssignments)
+* Pat Shiu: [Citi Bikes Available](http://patshiu.github.io/CriticalAPIsAssignments/Assignment_1/)
 
 
 ## Project 2: DUE 4/22
