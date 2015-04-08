@@ -18,6 +18,7 @@ This project can be broken into two parts: (1) getting the data from the API, an
 * Rubin Huang: [DNA Data](http://rubinhuang.com/critical_api/week1/)
 * Pat Shiu: [Citi Bikes Available](http://patshiu.github.io/CriticalAPIsAssignments/Assignment_1/)
 * Nicholas Hagans: [Instagram Visibility](https://github.com/hagansna/ITP-Class/tree/master/project1) (Need instagram.html, instagram1.js, and jquery to view) 
+* AV(Sehyun Kim) [Google Map] (http://104.131.12.68:3005/)
 
 
 ## Project 2: DUE 4/22
