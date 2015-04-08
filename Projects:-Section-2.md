@@ -15,7 +15,7 @@ This project can be broken into two parts: (1) getting the data from the API, an
 * Jingwen Zhu: [Pinstagram](http://104.131.178.150:3004/)
 * Kaz Sakamoto: [Foursquare Checkins](https://dl.dropboxusercontent.com/u/60299613/CriticalAPI_Project1/Checkins.html)
 [Foursquare Art in Chelsea](https://dl.dropboxusercontent.com/u/60299613/CriticalAPI_Project1/Art.html)
-
+* Rubin HUang: [DNA Data](http://rubinhuang.com/critical_api/week1/)
 
 
 ## Project 2: DUE 4/22
