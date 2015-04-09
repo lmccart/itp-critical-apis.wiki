@@ -21,6 +21,7 @@ This project can be broken into two parts: (1) getting the data from the API, an
 * AV(Sehyun Kim): [Google Map] (http://104.131.12.68:3005/)
 * Brigitte Jellinek: [Hip vs Clean](http://pure-refuge-8886.herokuapp.com/) comparing foursquare rankings and restaurant inspection scores for NYC restaurants
 * Ainsley O'Connell: [#gunporn] (http://www.ainsleyoc.com/critical-apis/project-1-instagrams-gunporn/)
+* Jeremy White: [headline poems] (https://github.com/jkentwhite/criticalApis/tree/master/assignmentOne)
 
 
 ## Project 2: DUE 4/22
