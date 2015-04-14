@@ -33,6 +33,13 @@ Use one of the above tools to obtain some data or create a system that somehow c
 
 
 ## Workshop 2: web scraping
+* Documentation
+  * [node.js](https://nodejs.org/)
+  * [cheerio](https://github.com/cheeriojs/cheerio) - jQuery-like HTML parsing node.js module
+  * [request](https://www.npmjs.com/package/request) - node.js module for loading HTML
+  * [mapbox.js](https://www.mapbox.com/mapbox.js/api/v2.1.8/)
+  * [leaflet.js](http://leafletjs.com/)
+  * [servi.js](https://github.com/antiboredom/servi.js/wiki) - framework for node.js apps
 * Examples
   * [cheerio basic extraction](https://github.com/lmccart/itp-critical-apis/tree/master/02_Scraping/00_cheerio_simple/server.js)
   * [ITP - scraping 1](https://github.com/lmccart/itp-critical-apis/tree/master/02_Scraping/01_cheerio_request_itp/server.js)
