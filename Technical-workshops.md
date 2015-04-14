@@ -33,6 +33,17 @@ Use one of the above tools to obtain some data or create a system that somehow c
 
 
 ## Workshop 2: web scraping
+* Examples
+  * [cheerio basic extraction](https://github.com/lmccart/itp-critical-apis/tree/master/02_Scraping/00_cheerio_simple/server.js)
+  * [ITP - scraping 1](https://github.com/lmccart/itp-critical-apis/tree/master/02_Scraping/01_cheerio_request_itp/server.js)
+  * [ITP - scraping 2](https://github.com/lmccart/itp-critical-apis/blob/master/02_Scraping/02_cheerio_request_itp2/server.js)
+  * [ITP - scraping multiple pages](https://github.com/lmccart/itp-critical-apis/blob/master/02_Scraping/03_cheerio_request_multiple_itp/server.js)
+  * [Craigslist - scraping 1](https://github.com/lmccart/itp-critical-apis/blob/master/02_Scraping/04_cheerio_request_craigslist/server.js)
+  * [Craigslist - scraping multiple pages](https://github.com/lmccart/itp-critical-apis/blob/master/02_Scraping/05_cheerio_request_multiple_craigslist/server.js)
+  * [Craigslist - store in db](https://github.com/lmccart/itp-critical-apis/blob/master/02_Scraping/06_cheerio_request_database/server.js)
+  * [Craigslist - store in db 2](https://github.com/lmccart/itp-critical-apis/blob/master/02_Scraping/07_cheerio_request_database2/server.js)
+  * [Craigslist - visualize with p5](https://github.com/lmccart/itp-critical-apis/blob/master/02_Scraping/08_cheerio_request_db_p5)
+  * [Craigslist - visualize with mapbox.js](https://github.com/lmccart/itp-critical-apis/tree/master/02_Scraping/09_cheerio_request_mapbox)
 
 ## Workshop 3: create your own API
 * Guest lecturer [Sam Slover](http://samslover.com/)
