@@ -52,7 +52,15 @@ Use one of the above tools to obtain some data or create a system that somehow c
   * [Craigslist - visualize with p5](https://github.com/lmccart/itp-critical-apis/blob/master/02_Scraping/08_cheerio_request_db_p5)
   * [Craigslist - visualize with mapbox.js](https://github.com/lmccart/itp-critical-apis/tree/master/02_Scraping/09_cheerio_request_mapbox)
 
-## Workshop 3: create your own API
+## Workshop 3: intro to Heroku and Express
+
+* Documentation
+  * [Getting started with Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs#introduction)
+* Examples
+  * [Hello world servi](https://github.com/lmccart/itp-critical-apis/tree/master/03_heroku_examples/00_servi_helloworld)
+  * [Hello world express](https://github.com/lmccart/itp-critical-apis/tree/master/03_heroku_examples/01_express_helloworld)
+
+## Workshop 4: create your own API
 * Guest lecturer [Sam Slover](http://samslover.com/)
 * Create your own API with node.js.
 * Model and collect data.
