@@ -12,7 +12,7 @@ Check out [this section](https://github.com/lmccart/itp-critical-apis/blob/maste
 This project can be broken into two parts: (1) getting the data from the API, and (2) displaying it somehow. Either part can be done programmatically or by hand.
 
 * Amelia Winger-Bearskin [Native American Search Term NYT API using p5](https://github.com/Ameliawb/CriticalAPIS_Project1_p5)
-* Jingwen Zhu: [Pinstagram](http://104.131.178.150:3004/)
+* Jingwen Zhu: [Pinstagram](http://45.55.151.96:3000/)
 * Kaz Sakamoto: [Foursquare Checkins](https://dl.dropboxusercontent.com/u/60299613/CriticalAPI_Project1/Checkins.html)
 [Foursquare Art in Chelsea](https://dl.dropboxusercontent.com/u/60299613/CriticalAPI_Project1/Art.html)
 * Rubin Huang: [DNA Data](http://rubinhuang.com/critical_api/week1/)
@@ -35,6 +35,7 @@ Use a web scraping technique to obtain some data not easily obtained from an API
 * Crystal Brusch [dull ideas](https://github.com/crystal-b/criticalAPIs/tree/master/project2)
 * Pat Shiu [pr0n.works](http://obsesstheprocess.com/uncategorized/tumblr-pr0n/)
 * Brigitte Jellinek [Facebook Archive Explorer](https://bjelline.github.io/facebook_archive_explorer/)
+* Jingwen Zhu [Mood Board](http://45.55.151.96:3000/moodboard.html)
 
 ## Project 3: DUE 5/6
 
