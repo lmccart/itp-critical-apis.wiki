@@ -33,6 +33,7 @@ Use a web scraping technique to obtain some data not easily obtained from an API
 
 
 * Crystal Brusch [dull ideas](https://github.com/crystal-b/criticalAPIs/tree/master/project2)
+* Pat Shiu [pr0n.works](http://obsesstheprocess.com/uncategorized/tumblr-pr0n/)
 
 ## Project 3: DUE 5/6
 
