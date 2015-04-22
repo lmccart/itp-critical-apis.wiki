@@ -31,6 +31,7 @@ Use a web scraping technique to obtain some data not easily obtained from an API
 * How could you recontextualize some information you find online to present a different point of view?
 * How could you make the data available to others? Think low-tech as well as high-tech.
 
+
 * Crystal Brusch [dull ideas](https://github.com/crystal-b/criticalAPIs/tree/master/project2)
 
 ## Project 3: DUE 5/6
