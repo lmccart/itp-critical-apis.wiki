@@ -36,6 +36,7 @@ Use a web scraping technique to obtain some data not easily obtained from an API
 * Pat Shiu [pr0n.works](http://obsesstheprocess.com/uncategorized/tumblr-pr0n/)
 * Brigitte Jellinek [Facebook Archive Explorer](https://bjelline.github.io/facebook_archive_explorer/)
 * Jingwen Zhu [Mood Board](http://45.55.151.96:3000/moodboard.html)
+* Nicholas Hagans [Traffic Camera](https://github.com/hagansna/ITP-Class/tree/master/project2)
 
 ## Project 3: DUE 5/6
 
