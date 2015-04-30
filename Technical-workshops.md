@@ -59,10 +59,10 @@ Use one of the above tools to obtain some data or create a system that somehow c
 * Examples
   * [Hello world servi](https://github.com/lmccart/itp-critical-apis/tree/master/03_heroku_examples/00_servi_helloworld)
   * [Hello world express](https://github.com/lmccart/itp-critical-apis/tree/master/03_heroku_examples/01_express_helloworld)
+  * [Sam Slover RESTful API demo code and notes](https://github.com/sslover/restful-api-node-express-mongodb-heroku-boilerplate)
 
-## Workshop 4: create your own API
-* Guest lecturer [Sam Slover](http://samslover.com/)
-* Create your own API with node.js.
-* Model and collect data.
-* Create and serve-up API endpoints in a RESTful style (responding with JSON).
-* [demo code and notes](https://github.com/sslover/restful-api-node-express-mongodb-heroku-boilerplate)
+## Workshop 4: working with Arduino
+* Download [Arduino IDE](http://www.arduino.cc/)
+* [Getting started](http://www.arduino.cc/en/Guide/ArduinoYun) with Arduino Yun
+* [Getting started video tutorial](https://www.youtube.com/watch?v=9-hPhWHWnvs)
+* ITP networks are a little tricky, here are instructions for [how to connect to itpsandbox](http://help.itp.nyu.edu/floor/wifi) - follow the directions under "Connecting to itpsandbox from a device that has no graphical interface".
