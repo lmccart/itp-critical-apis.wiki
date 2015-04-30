@@ -65,4 +65,5 @@ Use one of the above tools to obtain some data or create a system that somehow c
 * Download [Arduino IDE](http://www.arduino.cc/)
 * [Getting started](http://www.arduino.cc/en/Guide/ArduinoYun) with Arduino Yun
 * [Getting started video tutorial](https://www.youtube.com/watch?v=9-hPhWHWnvs)
-* ITP networks are a little tricky, here are instructions for [how to connect to itpsandbox](http://help.itp.nyu.edu/floor/wifi) - follow the directions under "Connecting to itpsandbox from a device that has no graphical interface".
+* ITP networks are a little tricky, here are instructions for [how to connect to itpsandbox](http://help.itp.nyu.edu/floor/wifi). Follow the directions under "Connecting to itpsandbox from a device that has no graphical interface".
+* Examples
