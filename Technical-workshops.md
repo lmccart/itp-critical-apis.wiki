@@ -66,4 +66,8 @@ Use one of the above tools to obtain some data or create a system that somehow c
 * [Getting started](http://www.arduino.cc/en/Guide/ArduinoYun) with Arduino Yun
 * [Getting started video tutorial](https://www.youtube.com/watch?v=9-hPhWHWnvs)
 * ITP networks are a little tricky, here are instructions for [how to connect to itpsandbox](http://help.itp.nyu.edu/floor/wifi). Follow the directions under "Connecting to itpsandbox from a device that has no graphical interface".
+* [Tutorial: setting up a pressure sensor](https://www.sparkfun.com/tutorials/389)
 * Examples
+  * [random blink server](https://github.com/lmccart/itp-critical-apis/tree/master/04_Arduino_Yun/00_get_value)
+  * [pressure sensor send](https://github.com/lmccart/itp-critical-apis/tree/master/04_Arduino_Yun/01_set_value)
+  * [pressure sensor send and visualize](https://github.com/lmccart/itp-critical-apis/tree/master/04_Arduino_Yun/02_set_value_p5)
