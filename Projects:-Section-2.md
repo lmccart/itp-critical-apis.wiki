@@ -22,6 +22,7 @@ This project can be broken into two parts: (1) getting the data from the API, an
 * Brigitte Jellinek: [Hip vs Clean](http://pure-refuge-8886.herokuapp.com/) comparing foursquare rankings and restaurant inspection scores for NYC restaurants
 * Ainsley O'Connell: [#gunporn] (http://www.ainsleyoc.com/critical-apis/project-1-instagrams-gunporn/)
 * Jeremy White: [headline poems] (https://github.com/jkentwhite/criticalApis/tree/master/assignmentOne)
+* Crystal Brusch: [school vs. pawn shop] (http://104.131.171.244:3000/project1/)
 
 
 ## Project 2: DUE 4/22
@@ -32,7 +33,7 @@ Use a web scraping technique to obtain some data not easily obtained from an API
 * How could you make the data available to others? Think low-tech as well as high-tech.
 
 #####Projects:
-* Crystal Brusch [dull ideas](https://github.com/crystal-b/criticalAPIs/tree/master/project2)
+* Crystal Brusch [dull ideas](https://github.com/crystal-b/criticalAPIs/tree/master/project2) | http://104.131.171.244:3000/project2/
 * Pat Shiu [pr0n.works](http://obsesstheprocess.com/uncategorized/tumblr-pr0n/)
 * Brigitte Jellinek [Facebook Archive Explorer](https://bjelline.github.io/facebook_archive_explorer/)
 * Jingwen Zhu [Mood Board](http://45.55.151.96:3001/)
