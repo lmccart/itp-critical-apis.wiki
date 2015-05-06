@@ -59,4 +59,4 @@ Some possibilities include:
 * Anything else of your choosing!
 
 #####Projects:
-* Pat Shiu: [Caption.Pr0n.works](http://caption.pr0n.works/)
+* Pat Shiu: [http://caption.pr0n.works/](http://caption.pr0n.works/)
